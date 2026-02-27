@@ -1,0 +1,19 @@
+Question 4: Sum of Odd Elements
+    public static void q4_sum_odd(Scanner sc) {
+        int n = sc.nextInt();
+        
+        // We use a 'long' instead of an 'int' here. 
+        // Edge case: If we have 100 elements each close to 10^9, 
+        // the sum will exceed the maximum value an 'int' can hold.
+        long totalSum = 0; 
+        
+        for (int i = 0; i < n; i++) {
+            int num = sc.nextInt();
+            // Check if odd (works for negative numbers too)
+            if (num % 2 != 0) {
+                totalSum += num;
+            }
+        }
+        
+        System.out.println(totalSum);
+    }

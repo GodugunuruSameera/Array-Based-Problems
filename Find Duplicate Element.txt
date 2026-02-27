@@ -1,0 +1,24 @@
+Question 5: Find Duplicate Element
+    public static void q5_duplicate(Scanner sc) {
+        int n = sc.nextInt();
+        int[] arr = new int[n];
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+
+        // Nested loops compare every element with every other element 
+        // (This strictly avoids inbuilt functions like HashSet or Arrays.sort)
+        for (int i = 0; i < n; i++) {
+            for (int j = i + 1; j < n; j++) {
+                if (arr[i] == arr[j]) {
+                    System.out.println(arr[i]);
+                    return; // Exit as soon as we find the single duplicate
+                }
+            }
+        }
+    }
+}
+
+
+
+
